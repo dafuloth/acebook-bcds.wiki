@@ -1,0 +1,1 @@
+First, we have to come up with a set of user stories so that we see how we should focus our efforts.
