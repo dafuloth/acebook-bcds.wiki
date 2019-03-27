@@ -15,9 +15,10 @@ travis login --pro
 ```
 Log into Soroush's Travis account:
 
+``
 travis setup heroku --com . 
-
-Add the following scripts to our travis.yml file:
+``
+The following scripts are added to our travis.yml file:
 ```
 deploy:
  provider: heroku
