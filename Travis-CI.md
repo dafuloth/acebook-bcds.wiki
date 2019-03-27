@@ -1,9 +1,11 @@
 Follow these setup instructions: https://medium.com/full-taxx/how-to-setup-travis-ci-for-a-rails-application-78a453963300
 
-- gem travis
-$ bundle
-$ travis init << creates travis.yml
+in Gemfile: gem 'travis'
 
+```bash
+$ bundle
+$ travis init # creates travis.yml
+```
 [input username and password for Travis account]
 
 Add this to the travis.yml
