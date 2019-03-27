@@ -7,7 +7,7 @@ We deploy our app to the Heroku by using the instructions:
 
 https://docs.travis-ci.com/user/deployment/heroku/"> https://docs.travis-ci.com/user/deployment/heroku/
 
-On master branch. Then we ran the command below:
+On master branch, run the commands:
 ```
 travis encrypt $(heroku auth:token) --add deploy.api_key --pro
 
