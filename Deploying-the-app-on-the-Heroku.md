@@ -39,7 +39,6 @@ In Heroku account, go to the “Deploy” section of your app select “GitHub�
 Wait 5 minutes.
 Here is the URL for the remotely hosted app. Visit this: https://acebook-bcds.herokuapp.com
 
-- * - 
 Adding collaborators to Heroku:
 In command line:
 ``` 
