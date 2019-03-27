@@ -15,5 +15,36 @@ Project Management:
 1. use Trello, ensure Trello is up to date
 2. colour-code tasks
 
+Process to document: How the workflow was organised, e.g.
+1. Tech stack
+2. Challenges and how we overcame them
+3. What have we learned
 
+Github:
+Always pull before starting work
+Change pairs every day
+Mob on set up - change driver every 15 mins - (end to end MVP)
+Every time a pair pushes to master, the other pair stops what they are doing and rebases to master.
+
+Needs:
+Tech needs
+Rails!
+Git flow team working (all)
+Figure out a strategy re merge conflicts
+CI Travis
+
+Values: 
+Values/personal needs
+XP values
+Communication is key regularly and bringing in quiet ppl (retros)
+Ask has anyone else got anything to say?
+Rotating chair (CBDS)
+Process for communicating issues
+Start of each retro ask how we are
+Approach coach if there are issues within the team
+Planning!!
+Realistic goals and small chunks/features
+Noone should feel left out during the work 
+Making sure everyone is up to speed
+Go slow if needed rather than driving on 
 
