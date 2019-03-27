@@ -5,7 +5,7 @@ Soroush's Heroku account is the only one that allows us to connect to the aceboo
 
 We deploy our app to the Heroku by using the instructions:
 
-<a href="https://docs.travis-ci.com/user/deployment/heroku/"> https://docs.travis-ci.com/user/deployment/heroku/ </a>
+https://docs.travis-ci.com/user/deployment/heroku/"> https://docs.travis-ci.com/user/deployment/heroku/
 
 We went to the master branch. Then we ran the command below:
 ```
@@ -28,7 +28,7 @@ deploy:
 
 ## After that, we used the following web page instructions to deploy on Heroku:
 
-< a href = "https://devcenter.heroku.com/articles/git"> https://devcenter.heroku.com/articles/git </a>
+https://devcenter.heroku.com/articles/git"> https://devcenter.heroku.com/articles/git
 ```
 heroku create
 heroku apps:rename acebook-bcds
