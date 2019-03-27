@@ -18,3 +18,7 @@ deploy:
  app: acebook-bcds
  run: "rake db:migrate"
 
+
+## After that, we used the following web page instructions to deploy on Heroku:
+
+< a href = "https://devcenter.heroku.com/articles/git"> https://devcenter.heroku.com/articles/git </a>
