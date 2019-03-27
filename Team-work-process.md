@@ -1,5 +1,6 @@
 Team Communication:
 1. standup in the morning 9:30 (15 min)
+    - to save time, have an agenda
 2. retro at end of the day 16:45
 3. an absent team-member can look at Trello and catch up with pair partner
 
