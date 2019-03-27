@@ -1,5 +1,4 @@
-Travis CI is deployed from Soroush’s account<br>
-Heroku is deployed from Soroush’s account
+Travis CI is deployed from Soroush’s account. Heroku is deployed from Soroush’s account
 
 Soroush's Heroku account is the only one that allows us to connect to the acebook remote repo, so we're using he account for both Heroku and Travis. 
 
