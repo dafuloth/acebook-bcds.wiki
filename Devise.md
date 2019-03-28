@@ -41,3 +41,9 @@ Manually create the view for the main page:
 ```
 root to: ‘main#index’
 ```
+
+password length can be specified in `/config/initializers/devise.rb`:
+```
+  # Range for password length.
+  config.password_length = 6..10
+```
