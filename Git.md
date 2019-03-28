@@ -1,6 +1,12 @@
+
 ## Git Process
 
-Committing a branch:
+### Golden rules
+
+1. Remember to pull first
+
+
+### Committing a branch:
 
 1. Always start working on a branch.
 
@@ -9,8 +15,6 @@ Committing a branch:
 3. Create the branch on Github and pull to local. 
 
 4. After a branch is committed, the other pair rebases to master.
-
-
 
 ## Challenges encountered
 
