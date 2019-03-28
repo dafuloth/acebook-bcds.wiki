@@ -1,17 +1,17 @@
 ```
-gem 'devise', '~> 4.2'
+$ gem 'devise', '~> 4.2'
 
-bundle
+$ bundle
 
-rake db:migrate
+$ rake db:migrate
 ```
 Check table plus that users table is there
 ```
-rails s
+$ rails s
 ```
 We haven’t got views, so now we generate the views
 ```
-rails generate devise:views
+$ rails generate devise:views
 ```
 Start the server and go to users/sign_up. There we see our form.
 
