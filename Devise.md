@@ -17,7 +17,7 @@ Start the server and go to users/sign_up. There we see our form.
 
 We committed this to the branch. 
 
-DON'T GENERATE THE CONTROLLERS with DEVISE.
+**DON'T GENERATE THE CONTROLLERS with DEVISE.** This breaks the routing.
 
 Everything in application.html appears on every page. So that’s why we put the nav bar here.
 
