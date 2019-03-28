@@ -1,0 +1,43 @@
+```
+gem 'devise', '~> 4.2'
+
+bundle
+
+rake db:migrate
+```
+Check table plus that users table is there
+```
+rails s
+```
+We haven’t got views, so now we generate the views
+```
+rails generate devise:views
+```
+Start the server and go to users/sign_up. There we see our form.
+
+We committed this to the branch. 
+
+DON'T GENERATE THE CONTROLLERS with DEVISE.
+
+Everything in application.html appears on every page. So that’s why we put the nav bar here.
+
+Manually create the view for the main page:
+
+1. We want to create a view for the homepage, so we created views/layouts/index.html.erb. In this view we put the links to sign up or sign in. 
+
+```
+<p class="navbar-text pull-right">
+<% if user_signed_in? %>
+  Logged in as <strong><%= current_user.email %></strong>.
+  <%= link_to 'Edit profile', edit_user_registration_path, :class => 'navbar-link' %> |
+  <%= link_to "Logout", destroy_user_session_path, method: :delete, :class => 'navbar-link'  %>
+<% else %>
+  <%= link_to "Sign up", new_user_registration_path, :class => 'navbar-link'  %> |
+  <%= link_to "Login", new_user_session_path, :class => 'navbar-link'  %>
+<% end %>
+</p>
+```
+2. Then in routes.rb, at the bottom add:
+```
+root to: ‘main#index’
+```
