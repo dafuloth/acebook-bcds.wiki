@@ -5,11 +5,11 @@ $ bundle
 
 $ rake db:migrate
 ```
-Check table plus that users table is there
+Check table plus that users table is there.
 ```
 $ rails s
 ```
-We haven’t got views, so now we generate the views
+We haven’t got views, so now we generate the views.
 ```
 $ rails generate devise:views
 ```
