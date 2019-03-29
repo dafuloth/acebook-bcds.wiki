@@ -25,6 +25,11 @@ Manually create the view for the main page:
 
 1. We want to create a view for the homepage, so we created views/layouts/index.html.erb. In this view we put the links to sign up or sign in. 
 
+2. We ran this command to generate the Main controller
+```
+$ bin/rails generate controller Main 
+```
+
 ```
 <p class="navbar-text pull-right">
 <% if user_signed_in? %>
