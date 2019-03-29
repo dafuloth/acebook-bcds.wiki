@@ -6,22 +6,18 @@ Travis CI is deployed from Soroush’s account. Heroku is also deployed from Sor
 
 Soroush's Heroku account is the only one that allows us to connect to the acebook remote repo, so we're using this account for both Heroku and Travis. 
 
-We deploy our app to the Heroku by using the instructions:
-
-https://docs.travis-ci.com/user/deployment/heroku/"> https://docs.travis-ci.com/user/deployment/heroku/
+We deploy our app to the Heroku by using the instructions: https://docs.travis-ci.com/user/deployment/heroku/
 
 On master branch, run the commands:
-```
+```bash
 travis encrypt $(heroku auth:token) --add deploy.api_key --pro
 
 travis login --pro
-```
-Log into Soroush's Travis account:
 
-``
-travis setup heroku --com
-``
-The following scripts are added to our travis.yml file:
+# Log into Soroush's Travis account.
+```
+
+The following is added to our travis.yml file:
 ```
 deploy:
  provider: heroku
@@ -29,31 +25,47 @@ deploy:
  app: acebook-bcds
  run: "rake db:migrate"
 ```
+Note that `api_key` would be filled in by the above command `travis encrypt $(heroku auth:token) --add deploy.api_key --pro` 
 
-We used the following web page instructions to deploy on Heroku:
+Alternatively, `travis setup heroku --com` can be used 
 
-https://devcenter.heroku.com/articles/git"> https://devcenter.heroku.com/articles/git
+
+We used the following web page instructions to deploy on Heroku: https://devcenter.heroku.com/articles/git
+
 ```
+# Run in root of project directory to create a new Heroku app: 
 heroku create
+
+# Renaming the randomly assigned app name to the name of our app:
 heroku apps:rename acebook-bcds
-git push heroku master   (this command might not be needed)
+
+# We will set up automatic deployment from GitHub repo but to start with lets push a copy from our local repo:
+git push heroku master
 ```
 In Heroku account, go to the “Deploy” section of your app select “GitHub” as your deployment method, connect to your github repo and in the “Automatic deploys” section select the production branch master and check the “Wait for CI to pass before deploy” checkbox.
 
 Wait 5 minutes.
 Here is the URL for the remotely hosted app. Visit this: https://acebook-bcds.herokuapp.com
 
-## If app deploys successfully to Heroku but doesn't run correctly
+## Heroku DB stuff
+
+### If app deploys successfully to Heroku but doesn't run correctly
 e.g. Clicking sign in, or sign up, doesn't work
 Try running:
 ```bash
-heroku login
-
+heroku login 
 # Log in to Heroku via the browser
-
-heroku run rake db:migrate
+heroku run rake db:migrate 
 
 ```
+### Looking inside the database that the Heroku app is using
+Look up the credentials for the Heroku app's database so that you are able to connect to it yourself, i.e. with TablePlus:  
+- Visit https://dashboard.heroku.com/apps/acebook-bcds/resources
+- Under *Add-ons*, click **Heroku Postgres**
+- Click **Settings** tab
+- Click the **View Credentials...** button next to _Database Credentials_
+- Note the Host/Port, User/Password, and Database name
+- Create a new connection in TablePlus so that you can connect to, and access, the database.
 
 ## Adding collaborators to Heroku:
 
