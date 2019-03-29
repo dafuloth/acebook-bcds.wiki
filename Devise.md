@@ -1,4 +1,4 @@
-```
+```bash
 $ gem 'devise', '~> 4.2'
 
 $ bundle
