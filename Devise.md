@@ -33,6 +33,7 @@ $ bin/rails generate controller Main
 ```
 
 3. Put this in the index view: 
+
 ```
 <p class="navbar-text pull-right">
 <% if user_signed_in? %>
@@ -45,6 +46,7 @@ $ bin/rails generate controller Main
 <% end %>
 </p>
 ```
+
 4. Then in routes.rb, at the bottom add:
 ```
 root to: ‘main#index’
