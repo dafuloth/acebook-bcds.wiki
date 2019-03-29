@@ -47,7 +47,7 @@ Here is the URL for the remotely hosted app. Visit this: https://acebook-bcds.he
 e.g. Clicking sign in, or sign up, doesn't work
 Try running:
 ```bash
-$ heroku login
+heroku login
 
 # Log in to Heroku via the browser
 
