@@ -23,7 +23,8 @@ Everything in application.html appears on every page. So that’s why we put the
 
 Manually create the view for the main page:
 
-1. We want to create a view for the homepage, so we created views/layouts/index.html.erb. In this view we put the links to sign up or sign in. 
+1. We want to create a view for the homepage, so we created views/layouts/index.html.erb. In this view we put the links to sign up or sign in. This is not a Devise view, it's just a rails view. It just contains links to Sign up and Log in. 
+
 ```
 
 2. We ran this command to generate the Main controller
@@ -31,6 +32,7 @@ Manually create the view for the main page:
 $ bin/rails generate controller Main 
 ```
 
+3. Put this in the index view: 
 ```
 <p class="navbar-text pull-right">
 <% if user_signed_in? %>
@@ -43,7 +45,7 @@ $ bin/rails generate controller Main
 <% end %>
 </p>
 ```
-3. Then in routes.rb, at the bottom add:
+4. Then in routes.rb, at the bottom add:
 ```
 root to: ‘main#index’
 ```
