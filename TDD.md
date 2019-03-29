@@ -13,6 +13,9 @@ See this in spec/models/user_spec.rb
 - We installed the simpleCov gem and added ```require 'simplecov'```  ```SimpleCov.start``` to the top of specHelper
 - From root, $ ```open coverage/index.html``` to see full test coverage report
 
+## Issues and challenges
+- we think that require 'rails_helper' is unnecessary because it's included in main_helper_spec so have removed it from individual spec files.
+
 
 
 
