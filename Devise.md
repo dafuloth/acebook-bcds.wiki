@@ -24,6 +24,7 @@ Everything in application.html appears on every page. So that’s why we put the
 Manually create the view for the main page:
 
 1. We want to create a view for the homepage, so we created views/layouts/index.html.erb. In this view we put the links to sign up or sign in. 
+```
 
 2. We ran this command to generate the Main controller
 ```
@@ -42,7 +43,7 @@ $ bin/rails generate controller Main
 <% end %>
 </p>
 ```
-2. Then in routes.rb, at the bottom add:
+3. Then in routes.rb, at the bottom add:
 ```
 root to: ‘main#index’
 ```
@@ -52,3 +53,5 @@ password length can be specified in `/config/initializers/devise.rb`:
   # Range for password length.
   config.password_length = 6..10
 ```
+
+[ if you type $ bin/rails generate controller Main index, it will automatically generates the index view and updates the root with get 'main/index', but you still need to add root to: 'main#index ]
