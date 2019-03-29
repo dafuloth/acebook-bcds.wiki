@@ -43,6 +43,18 @@ In Heroku account, go to the “Deploy” section of your app select “GitHub�
 Wait 5 minutes.
 Here is the URL for the remotely hosted app. Visit this: https://acebook-bcds.herokuapp.com
 
+## If app deploys successfully to Heroku but doesn't run correctly
+e.g. Clicking sign in, or sign up, doesn't work
+Try running:
+```bash
+$ heroku login
+
+# Log in to Heroku via the browser
+
+heroku run rake db:migrate
+
+```
+
 ## Adding collaborators to Heroku:
 
 In command line:
