@@ -34,7 +34,6 @@ $ bin/rails generate controller Main
 
 3. Put this in the index view: 
 
-```
 <p class="navbar-text pull-right">
 <% if user_signed_in? %>
   Logged in as <strong><%= current_user.email %></strong>.
@@ -45,7 +44,6 @@ $ bin/rails generate controller Main
   <%= link_to "Login", new_user_session_path, :class => 'navbar-link'  %>
 <% end %>
 </p>
-```
 
 4. Then in routes.rb, at the bottom add:
 ```
