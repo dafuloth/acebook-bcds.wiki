@@ -27,7 +27,7 @@ How the workflow was organised, e.g.
 **Github:**
 - Always pull before starting work
 - Change pairs every day _remove? Not GitHub related, already mentioned in Pairing/Mobbing_ 
-Mob on set up - change driver every 15 mins - (end to end MVP) _remove? Not GitHub related, already mentioned in Pairing/Mobbing_ 
+- Mob on set up - change driver every 15 mins - (end to end MVP) _remove? Not GitHub related, already mentioned in Pairing/Mobbing_ 
 - Every time a pair pushes to master, the other pair stops what they are doing and rebases to master. _is this about PR? Maybe change to "code review by two team members"_ 
 
 ## Values and personal needs
