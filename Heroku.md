@@ -36,7 +36,7 @@ We used the following web page instructions to deploy on Heroku: https://devcent
 # Run in root of project directory to create a new Heroku app: 
 heroku create
 
-# Renaming the randomly assigned app name to the name of our app:
+# Rename randomly assigned app name to the name of our app:
 heroku apps:rename acebook-bcds
 
 # Make sure that that url of Heroku remote is still correct:
