@@ -39,6 +39,17 @@ heroku create
 # Renaming the randomly assigned app name to the name of our app:
 heroku apps:rename acebook-bcds
 
+# Make sure that that url of Heroku remote is still correct:
+git remote -v
+
+# Expect the following two lines to be present:
+# heroku	https://git.heroku.com/acebook-bcds.git (fetch)
+# heroku	https://git.heroku.com/acebook-bcds.git (push)
+
+# If necessary, run the following git remote commands to remove and re-add the Heroku repo url:
+git remote rm heroku
+git remote add heroku https://git.heroku.com/acebook-bcds.git
+
 # We will set up automatic deployment from GitHub repo but to start with lets push a copy from our local repo:
 git push heroku master
 ```
