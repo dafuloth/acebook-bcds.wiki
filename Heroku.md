@@ -9,6 +9,7 @@ Soroush's Heroku account is the only one that allows us to connect to the aceboo
 We deploy our app to the Heroku by using the instructions: https://docs.travis-ci.com/user/deployment/heroku/
 
 On master branch, run the commands:
+
 ```bash
 travis encrypt $(heroku auth:token) --add deploy.api_key --pro
 
@@ -50,7 +51,7 @@ git remote -v
 git remote rm heroku
 git remote add heroku https://git.heroku.com/acebook-bcds.git
 
-# We will set up automatic deployment from GitHub repo but to start with lets push a copy from our local repo:
+# We will set up automatic deployment from GitHub repo but to start with we can push a copy from our local repo:
 git push heroku master
 ```
 In Heroku account, go to the “Deploy” section of your app select “GitHub” as your deployment method, connect to your github repo and in the “Automatic deploys” section select the production branch master and check the “Wait for CI to pass before deploy” checkbox.
