@@ -27,8 +27,9 @@ Manually create the view for the main page:
 
 2. We ran this command to generate the Main controller
 ```
-$ bin/rails generate controller Main 
+$ bin/rails generate controller Main index
 ```
+The `index` is actually crucial because it means that the controller Main will have an action called in
 
 3. Put this in the index view, ie in file: views/layouts/index.html.erb: 
 ```
