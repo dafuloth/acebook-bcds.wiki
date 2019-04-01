@@ -1,8 +1,0 @@
-config/database.yml shows name and type of databases.
-
-Use TablePlus to view tables:
-
-create the connection to pgapp_development and pgapp_test and pgapp_production
-When deployed on Heroku, it's also possible to view the remote database. See the Heroku wiki document
-
-
