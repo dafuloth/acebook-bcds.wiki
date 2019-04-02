@@ -41,4 +41,12 @@ In order to be able to do the deleting process for the different posts, we shoul
 3. in the file `views/main/index.html.erb`, we add the button for deleting each post when it is shown. 
 
 
+### TDD the feature in which a user can only delete and update his/her posts:
 
+At first, we will write the test to check the user is only able to see the links delete and update for his or her posts:
+
+we will correct the file `spec/features/delete_post_spec.rb` and write a new test. 
+
+In this test, it will be checked that the user who has made the post will see the delete and update links only. 
+
+Then, we will add an if statement in the `controllers/views/main/index.html.erb` file that enables us to see the delete and update buttons only when the time the id of the current user is equall to the user_if of the post. 
