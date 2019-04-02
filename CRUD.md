@@ -31,4 +31,14 @@ In order to be able to do the deleting process for the different posts, we shoul
 
 1. We write the test in the file `spec/features/delete_post_spec.rb`
 
-2. Then we define a method called destroy on the post
+2. Then we define a method called destroy on the `posts_controller.rb` in the `destroy` method, we will find the post by means of `params[:id]` which is the id of each post. The we will use the 'destroy' method to delete it form database. 
+` def destroy
+    @post = Post.find(params[:id])
+    @post.destroy
+    redirect_to root_url
+  end` 
+
+3. in the file `views/main/index.html.erb`, we add the button for deleting each post when it is shown. 
+
+
+
