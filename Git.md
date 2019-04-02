@@ -48,3 +48,11 @@ git add .
 git commit -m <message>
 git push force
 ```
+
+## How to review a PR
+```
+git checkout branch that is being reviewed
+bundle
+rails s
+rspec
+```
