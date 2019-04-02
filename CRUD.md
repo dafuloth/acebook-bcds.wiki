@@ -18,7 +18,7 @@
 - Write unit test for 'update' in same format at 'create' test. It passes automatically.
 - We use ```PATCH /``` because we are only updating part of a post, the message
 
-- in views/main/index.html.erb, add an update method. ```link_to "Update", edit_post_path(path)```. This passes the post to the deit filed
+- in `views/main/index.html.erb`, add an update method. `link_to "Update", edit_post_path(path)`. This passes the post to the deit filed
 - in posts_controller.rb need to make an edit view
 - make a new file in posts edit.html.erb and create a form (similar to new post)
 
