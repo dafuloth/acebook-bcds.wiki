@@ -49,4 +49,8 @@ we will correct the file `spec/features/delete_post_spec.rb` and write a new tes
 
 In this test, it will be checked that the user who has made the post will see the delete and update links only. 
 
-Then, we will add an if statement in the `controllers/views/main/index.html.erb` file that enables us to see the delete and update buttons only when the time the id of the current user is equall to the user_if of the post. 
+Then, we will add an if statement in the `controllers/views/main/index.html.erb` file that enables us to see the delete and update buttons only when the time the id of the current user is equall to the user_if of the post.
+
+so, now we will see the update and delete buttons for each post when the user who has created the post is logged in. 
+
+ 
