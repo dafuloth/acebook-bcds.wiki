@@ -25,6 +25,10 @@
 - after `posts_controller.rb` need to make an edit view
 - make a new file in posts `edit.html.erb` and create a form (similar to new post)
 
-### 'DELETE /`
-- At the point of `Unknown action: The action 'update' could not be found for PostsController`:
-  - def the `update` method in posts_controller.rb (i.e. `def update ... end`)
+### Delete
+
+In order to be able to do the deleting process for the different posts, we should make the following steps:
+
+1. We write the test in the file `spec/features/delete_post_spec.rb`
+
+2. Then we define a method called destroy on the post
