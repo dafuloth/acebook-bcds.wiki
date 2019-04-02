@@ -1,6 +1,5 @@
 ## Sign up, sign in, sign out
 
-
 The devise gem is used to handle the issues related to users such as sign-up, sign-in and sign-out.
 
 In order to use the devise gem, we make the following steps:
@@ -26,7 +25,9 @@ $ rails generate devise User
 6. Creating the user table by the following command in terminal:
 
 rails db:migrate
---------------------------------------
+
+## Steps
+
 ```bash
 $ gem 'devise', '~> 4.2'
 
