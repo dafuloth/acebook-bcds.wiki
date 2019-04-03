@@ -47,7 +47,7 @@ rails routes
 ## Update main.index.html.erb
 Add a link to the view
 ```
-<% link_to like, new_like_path %>
+<% link_to "like", new_like_path %>
 ```
 
 
