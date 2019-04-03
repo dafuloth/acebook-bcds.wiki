@@ -12,7 +12,6 @@ A signed in user can:
 
 Follow these instructions: https://medium.com/full-taxx/how-to-add-likes-to-posts-in-rails-e81430101bc2
 
-
 ```
 rails g model Like post:references user:references
 
@@ -34,9 +33,11 @@ Write the feature test: users_can_like_posts_spec.rb
 We've decided to go with a link because it's simpler. 
 
 ## Add resource
-Add to config/routes.rb
+Add to config/routes.rb . We use nested routes for likes
 ```
-resources :likes
+resources :posts do 
+  resources :likes
+end 
 ```
 
 Now we can see the routes in the routes:
@@ -44,17 +45,26 @@ Now we can see the routes in the routes:
 rails routes
 ```
 ## Update main.index.html.erb
-Add a link to the view
+Add a link to the view - id 'Like' means that the link will be read as 'Like' even if we use an emoji as the view.
 ```
-<%= link_to "like", new_like_path %>
+<%= link_to "👍", post_likes_path(post), :id => 'Like', method: :post %>
 ```
+
+## Remove underline using CSS
+in application.css
+```#Like {text-decoration: none;}```
 
 ## Run the tests
 We get a failing error because we need to define the 'new' method for likes. 
 
+## Create views/likes/new.html.erb
+Do similar form to post
 
+## In likes/controller
+- ```before_action :find_post```
+- ```create``` method: create a like with user id and redirect to root 
+- private ```find_post``` method: find the post by ```:post_id```
 
-
-
-
+## In model
+Set up dependencies posts & users ```has_many``` likes, and likes ```belong_to``` posts & users 
 
