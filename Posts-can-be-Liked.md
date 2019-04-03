@@ -8,7 +8,7 @@ A signed in user can:
 <br>a count of likes shows next to the like emoji
 <br>Users can like each post only once
 
-## Process
+## Process
 
 Follow these instructions: https://medium.com/full-taxx/how-to-add-likes-to-posts-in-rails-e81430101bc2
 
