@@ -1,16 +1,16 @@
 ##(Feature) Posts can be 'liked'
 
-<p>DESCRIPTION<br>
+## DESCRIPTION
 Posts and comments can be 'liked' and the number of likes is visible next to the post or comment
 
-<p>ACCEPTANCE CRITERIA
+## ACCEPTANCE CRITERIA
 A signed in user can:
 
 <br>click on a 'like' emoji next to posts and comments to indicate a like, and can then click on it to remove that like.
 <br>a count of likes shows next to the like emoji
 <br>Users can like each post only once
 
-<p>PROCESS
+## PROCESS
 
 follow these instructions: https://medium.com/full-taxx/how-to-add-likes-to-posts-in-rails-e81430101bc2
 
