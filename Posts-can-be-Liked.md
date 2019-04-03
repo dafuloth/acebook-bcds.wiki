@@ -48,6 +48,7 @@ rails routes
 Add a link to the view
 ```
 <% link_to like, new_like_path %>
+```
 
 
 
