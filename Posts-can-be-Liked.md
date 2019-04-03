@@ -1,4 +1,4 @@
-##*(Feature) Posts can be 'liked'*
+##(Feature) Posts can be 'liked'
 
 <p>DESCRIPTION<br>
 Posts and comments can be 'liked' and the number of likes is visible next to the post or comment
