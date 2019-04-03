@@ -40,8 +40,15 @@ Add to config/routes.rb
 resources :likes
 ```
 
+Now we can see the routes in the routes:
+```
+rails routes
+```
 ## Update main.index.html.erb
 Add a link to the view
+```
+<% link_to like, new_like_path %>
+
 
 
 
