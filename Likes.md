@@ -66,5 +66,17 @@ Do similar form to post
 - private ```find_post``` method: find the post by ```:post_id```
 
 ## In model
-Set up dependencies posts & users ```has_many``` likes, and likes ```belong_to``` posts & users 
+- Set up dependencies posts & users ```has_many``` likes, and likes ```belong_to``` posts & users 
+
+
+## Counting likes
+in index.html.erb
+```posts.all.likes.length```
+
+## User can't do multiple likes & can 'unlike'
+We decided that if a user clicks on a like it will delete it. That deals with both ensuring a user does not have multiple likes, and that they can 'unlike'. In 
+```if Like.where(user_id: current_user.id, post_id: post_id).exists?```
+
+- in likes_controller.rb
+create ```destroy``` method 
 
