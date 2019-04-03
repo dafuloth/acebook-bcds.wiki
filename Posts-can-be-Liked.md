@@ -11,7 +11,7 @@ A signed in user can:
 
 ## Process
 
-follow these instructions: https://medium.com/full-taxx/how-to-add-likes-to-posts-in-rails-e81430101bc2
+Follow these instructions: https://medium.com/full-taxx/how-to-add-likes-to-posts-in-rails-e81430101bc2
 
 
 ```
