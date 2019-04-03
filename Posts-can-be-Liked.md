@@ -1,4 +1,4 @@
-##(Feature) Posts can be 'liked'
+## (Feature) Posts can be 'liked'
 
 ## DESCRIPTION
 Posts and comments can be 'liked' and the number of likes is visible next to the post or comment
@@ -13,6 +13,7 @@ A signed in user can:
 ## PROCESS
 
 follow these instructions: https://medium.com/full-taxx/how-to-add-likes-to-posts-in-rails-e81430101bc2
+
 
 ```
 rails g model Like post:references user:references
