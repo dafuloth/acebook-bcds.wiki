@@ -80,3 +80,5 @@ We decided that if a user clicks on a like it will delete it. That deals with bo
 - in likes_controller.rb
 create ```destroy``` method 
 
+## User can only like a post once
+- Add ``` already_liked?``` private method in likes controller
