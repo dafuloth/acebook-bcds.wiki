@@ -9,7 +9,7 @@ We will use the `materializecss.com` website frameworks for that.
 
 - Application erb contains the navbar as this view is rendered application-wide.
 ```<div class= "container">
-<nav>put the navigation bar links in here</nav>
+<nav>```put the navigation bar links in here```</nav>```
 ```
 The ```<% yield %> ```renders the next view which is index.html
 
