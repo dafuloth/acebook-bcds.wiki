@@ -76,10 +76,30 @@ in index.html.erb
 
 ## User can't do multiple likes & can 'unlike'
 We decided that if a user clicks on a like it will delete it. That deals with both ensuring a user does not have multiple likes, and that they can 'unlike'. In 
-```if Like.where(user_id: current_user.id, post_id: post_id).exists?```
+```
+<%= mylike = Like.where(user_id: current_user.id, post_id: post.id %>
+<% if mylike.exists? %>
+<%= link_to "👍🏻", post_like_path(post, mylike.id)), :id => 'Like' %>
+# snippet 
+```
 
 - in likes_controller.rb
 create ```destroy``` method 
+create ```find_like ``` private method, and add this method to before_action
 
-## User can only like a post once
-- Add ``` already_liked?``` private method in likes controller
+## Defining associations
+- Since posts and users have many likes and posts, in the Post model, add:
+```
+has_many :likes, dependent: :destroy
+```
+In the User model, add:
+```
+has_many :user, dependent: :destroy
+```
+
+
+
+
+
+
+
