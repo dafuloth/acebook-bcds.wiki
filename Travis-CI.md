@@ -8,24 +8,8 @@ $ travis init # creates travis.yml
 ```
 [input username and password for Travis account]
 
-Add this to the travis.yml
-rvm: '2.6.0'
+In the travis file - we set out our setup for travis to run in [```travis.yml```](https://github.com/soroushh/acebook-bcds/blob/master/.travis.yml)
 
-services:
- - postgresql
-
-script:
- - mkdir -p spec && bundle exec rspec spec
-
-before_install:
-- sudo apt-get update -qq
-- sudo apt-get install -qq postgresql-server-dev-9.3
-- gem update --system
-- gem install bundler
-
-before_script:
- - psql -c 'create database pgapp_test;' -U postgres
- - psql -d pgapp_test -c 'CREATE TABLE "posts" ("id" SERIAL PRIMARY KEY, "message" VARCHAR(200), "created_at" TIMESTAMP, "updated_at" TIMESTAMP);'
 
 
 Git add and commit. 
