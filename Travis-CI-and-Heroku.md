@@ -1,8 +1,8 @@
-If the `.travis.yml` file does not already exist, create it: `travis init`.
+If the `.travis.yml` file does not already exist, create it: `travis init`. There is a wiki document specifically for Travis CI so I don't want to duplicate: https://github.com/soroushh/acebook-bcds/wiki/Travis-CI
 
 Travis CI is deployed from Soroush’s account. Heroku is also deployed from Soroush’s account.
 
-Soroush's Heroku account is the only one that allows us to connect to the acebook remote repo, so we're using this account for both Heroku and Travis. 
+Soroush's Heroku account is the only one that allows us to connect to the   remote repo, so we're using this account for both Heroku and Travis. 
 
 We deploy our app to the Heroku by using the instructions: https://docs.travis-ci.com/user/deployment/heroku/
 
