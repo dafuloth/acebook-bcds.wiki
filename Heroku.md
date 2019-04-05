@@ -28,9 +28,9 @@ deploy:
   on:
     repo: soroushh/acebook-bcds
 ```
-Note that `api_key` would be filled in by the above command `travis encrypt $(heroku auth:token) --add deploy.api_key --pro` 
+`travis setup heroku --pro` will fill in the `api_key`.
 
-Alternatively, `travis setup heroku --pro` can be used 
+If it is ever necessary to regenerate/replace this key, use `travis encrypt $(heroku auth:token) --add deploy.api_key --pro` or else rerun the setup with `travis setup heroku --pro`.
 
 Note that use of '--pro' is because this project is deployed on `travis-ci.com`. If it used  `travis-ci.org`, then the command should be run with `--org` instead.
 
@@ -40,7 +40,7 @@ We used the following web page instructions to deploy on Heroku: https://devcent
 # Run in root of project directory to create a new Heroku app: 
 heroku create
 
-# Because we did not run `heroku create acebook-bcds`, we must rename it:
+# Because we did not run `heroku create acebook-bcds`, we had to rename it:
 heroku apps:rename acebook-bcds
 
 # Make sure that that url of Heroku remote is still correct:
