@@ -13,6 +13,16 @@ We will use the `materializecss.com` website frameworks for that.
 ```
 The ```<% yield %> ```renders the next view which is index.html
 
+## Adding fonts
+
+- Added the name of the fonts to a font-family to apps/assets/stylesheets/application.scss thus:
+```
+html { 
+font-family: Trebuchet, GillSans, sans-serif
+}
+```
+Then in index.html you just add the the font-family to the style.
+
 ## RSpec
 
 - Making changes to the Layouts/application.html.erb and Layouts/index.html.erb files, we run RSpec after each change to ensure the tests are still passing. 
