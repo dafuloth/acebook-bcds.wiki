@@ -1,6 +1,4 @@
-URL to access our app from remote server: 
-
-https://acebook-bcds.herokuapp.com/
+If the `.travis.yml` file does not already exist, create it: `travis init`.
 
 Travis CI is deployed from Soroush’s account. Heroku is also deployed from Soroush’s account.
 
@@ -11,14 +9,13 @@ We deploy our app to the Heroku by using the instructions: https://docs.travis-c
 On master branch, run the commands:
 
 ```bash
-travis encrypt $(heroku auth:token) --add deploy.api_key --pro
+travis login --pro  # Log into Soroush's Travis account.
+heroku login
 
-travis login --pro
-
-# Log into Soroush's Travis account.
+travis setup heroku --pro
 ```
 
-The travis.yml file should have an `deploy:` similar to the following:
+The travis.yml file should have a section named `deploy:` similar to the following:
 ```
 deploy:
   provider: heroku
@@ -28,11 +25,11 @@ deploy:
   on:
     repo: soroushh/acebook-bcds
 ```
-`travis setup heroku --pro` will fill in the `api_key`.
+`api_key` is filled in by `travis setup heroku --pro`.
 
 If it is ever necessary to regenerate/replace this key, use `travis encrypt $(heroku auth:token) --add deploy.api_key --pro` or else rerun the setup with `travis setup heroku --pro`.
 
-Note that use of '--pro' is because this project is deployed on `travis-ci.com`. If it used  `travis-ci.org`, then the command should be run with `--org` instead.
+Note that use of '--pro' is because this project is deployed on `travis-ci.com`. If it was on `travis-ci.org`, then the command should be run with `--org` instead.
 
 We used the following web page instructions to deploy on Heroku: https://devcenter.heroku.com/articles/git
 
