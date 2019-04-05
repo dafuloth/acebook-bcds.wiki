@@ -1,7 +1,7 @@
 URL to access our app from remote server: 
-```bash
+
 https://acebook-bcds.herokuapp.com/
-```
+
 Travis CI is deployed from Soroush’s account. Heroku is also deployed from Soroush’s account.
 
 Soroush's Heroku account is the only one that allows us to connect to the acebook remote repo, so we're using this account for both Heroku and Travis. 
@@ -18,18 +18,21 @@ travis login --pro
 # Log into Soroush's Travis account.
 ```
 
-The following is added to our travis.yml file:
+The travis.yml file should have an `deploy:` similar to the following:
 ```
 deploy:
- provider: heroku
- api_key: ...
- app: acebook-bcds
- run: "rake db:migrate"
+  provider: heroku
+  api_key:
+    secure: ...
+  app: acebook-bcds
+  on:
+    repo: soroushh/acebook-bcds
 ```
 Note that `api_key` would be filled in by the above command `travis encrypt $(heroku auth:token) --add deploy.api_key --pro` 
 
-Alternatively, `travis setup heroku --com` can be used 
+Alternatively, `travis setup heroku --pro` can be used 
 
+Note that use of '--pro' is because this project is deployed on `travis-ci.com`. If it used  `travis-ci.org`, then the command should be run with `--org` instead.
 
 We used the following web page instructions to deploy on Heroku: https://devcenter.heroku.com/articles/git
 
@@ -37,7 +40,7 @@ We used the following web page instructions to deploy on Heroku: https://devcent
 # Run in root of project directory to create a new Heroku app: 
 heroku create
 
-# Rename randomly assigned app name to the name of our app:
+# Because we did not run `heroku create acebook-bcds`, we must rename it:
 heroku apps:rename acebook-bcds
 
 # Make sure that that url of Heroku remote is still correct:
@@ -56,8 +59,9 @@ git push heroku master
 ```
 In Heroku account, go to the “Deploy” section of your app select “GitHub” as your deployment method, connect to your github repo and in the “Automatic deploys” section select the production branch master and check the “Wait for CI to pass before deploy” checkbox.
 
-Wait 5 minutes.
-Here is the URL for the remotely hosted app. Visit this: https://acebook-bcds.herokuapp.com
+Wait 5 minutes for Travis-CI to finish deploying.
+
+Here is the URL for the remotely hosted app is now hosted here: https://acebook-bcds.herokuapp.com
 
 ## Heroku DB stuff
 
