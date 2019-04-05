@@ -13,6 +13,10 @@ We will use the `materializecss.com` website frameworks for that.
 ```
 The ```<% yield %> ```renders the next view which is index.html
 
+## RSpec
+
+- Making changes to the Layouts/application.html.erb and Layouts/index.html.erb files, we run RSpec after each change to ensure the tests are still passing. 
+
 
 
 
