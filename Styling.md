@@ -7,7 +7,7 @@ We will use the `materializecss.com` website frameworks for that.
 
 ## Applying style to the views
 
-- Application erb contains the navbar as this view is rendered application-wide.
+- Layouts/application.html.erb contains the navbar as this view is rendered application-wide.
 ```<div class= "container">
 <nav>put the navigation bar links in here</nav>
 ```
