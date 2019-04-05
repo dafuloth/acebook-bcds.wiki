@@ -1,6 +1,9 @@
 Follow these setup instructions: https://medium.com/full-taxx/how-to-setup-travis-ci-for-a-rails-application-78a453963300
 
-in Gemfile: gem 'travis'
+```bash
+# in Gemfile:
+gem 'travis'
+```
 
 ```bash
 $ bundle
